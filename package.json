@@ -1,0 +1,21 @@
+{
+  "name": "tradeindex",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "backtest:download": "tsx backtest/download.ts",
+    "backtest:run": "tsx backtest/runner.ts",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@cloudflare/workers-types": "^4.20240620.0",
+    "undici": "^7.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.4.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0",
+    "wrangler": "^3.60.0"
+  }
+}

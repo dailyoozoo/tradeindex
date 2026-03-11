@@ -1,0 +1,10 @@
+name = "tradeindex"
+main = "src/index.ts"
+compatibility_date = "2024-06-20"
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[[kv_namespaces]]
+binding = "SIGNAL_CACHE"
+id = "f3dbec07e6164f8dad7a70bc4e7cc368"
